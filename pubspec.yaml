@@ -1,0 +1,38 @@
+name: schedule_hj
+description: "스케줄 관리 앱"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # 상태 관리 (ChangeNotifier 주입)
+  provider: ^6.1.5
+  # 휴대폰 내부 저장
+  shared_preferences: ^2.5.3
+  path_provider: ^2.1.5
+  # 카메라 / 갤러리
+  image_picker: ^1.2.0
+  # 알림
+  flutter_local_notifications: ^23.2.0
+  timezone: ^0.11.0
+  # 달력 UI / 날짜 형식
+  table_calendar: ^3.3.0
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png

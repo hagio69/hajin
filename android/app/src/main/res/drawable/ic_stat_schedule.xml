@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 상태 표시줄 알림 아이콘 (흰색 S) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M 16.08,7.44 C 15.12,5.52,13.44,4.80,12.00,4.80 C 9.60,4.80,7.68,6.24,7.68,8.52 C 7.68,10.92,9.96,11.52,12.00,12.00 C 14.04,12.48,16.32,13.08,16.32,15.48 C 16.32,17.76,14.40,19.20,12.00,19.20 C 10.32,19.20,8.64,18.48,7.80,16.68"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+</vector>
